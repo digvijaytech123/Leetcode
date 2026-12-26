@@ -5,10 +5,27 @@
 ## Array
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/digvijaytech123/Leetcode/tree/master/0075-sort-colors) |
 | [0238-product-of-array-except-self](https://github.com/digvijaytech123/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0485-max-consecutive-ones](https://github.com/digvijaytech123/Leetcode/tree/master/0485-max-consecutive-ones) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/digvijaytech123/Leetcode/tree/master/0238-product-of-array-except-self) |
+## Two Pointers
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/digvijaytech123/Leetcode/tree/master/0075-sort-colors) |
+## Sorting
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/digvijaytech123/Leetcode/tree/master/0075-sort-colors) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/digvijaytech123/Leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/digvijaytech123/Leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
