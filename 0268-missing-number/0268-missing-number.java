@@ -1,15 +1,11 @@
 class Solution {
     public int missingNumber(int[] nums) {
         int n = nums.length;
-        boolean[] freq = new boolean[n+1];
-        for(int i=0;i<n;i++){
-            freq[nums[i]] = true;
+        int sum = 0;
+        for(int i=0; i<n;i++){
+            sum+=nums[i];
         }
-        for(int i=0;i<=n;i++){
-            if(!freq[i]){
-                return i;
-            }
-        }
-        return -1;
+        int maxsum = (n*(n+1))/2;
+        return maxsum - sum;
         }
     }
