@@ -6,6 +6,7 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/digvijaytech123/Leetcode/tree/master/0075-sort-colors) |
+| [0189-rotate-array](https://github.com/digvijaytech123/Leetcode/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/digvijaytech123/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0485-max-consecutive-ones](https://github.com/digvijaytech123/Leetcode/tree/master/0485-max-consecutive-ones) |
 ## Prefix Sum
@@ -16,6 +17,7 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/digvijaytech123/Leetcode/tree/master/0075-sort-colors) |
+| [0189-rotate-array](https://github.com/digvijaytech123/Leetcode/tree/master/0189-rotate-array) |
 ## Sorting
 |  |
 | ------- |
@@ -28,4 +30,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/digvijaytech123/Leetcode/tree/master/0075-sort-colors) |
+## Math
+|  |
+| ------- |
+| [0189-rotate-array](https://github.com/digvijaytech123/Leetcode/tree/master/0189-rotate-array) |
 <!---LeetCode Topics End-->
