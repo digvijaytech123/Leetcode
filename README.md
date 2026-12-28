@@ -29,6 +29,7 @@
 | ------- |
 | [0075-sort-colors](https://github.com/digvijaytech123/Leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/digvijaytech123/Leetcode/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/digvijaytech123/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/digvijaytech123/Leetcode/tree/master/0268-missing-number) |
 ## Quicksort
 |  |
@@ -58,6 +59,7 @@
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/digvijaytech123/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/digvijaytech123/Leetcode/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/digvijaytech123/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/digvijaytech123/Leetcode/tree/master/0268-missing-number) |
 ## Counting
 |  |
@@ -87,4 +89,8 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/digvijaytech123/Leetcode/tree/master/0042-trapping-rain-water) |
+## String
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/digvijaytech123/Leetcode/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
