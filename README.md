@@ -5,6 +5,7 @@
 ## Array
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/digvijaytech123/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/digvijaytech123/Leetcode/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/digvijaytech123/Leetcode/tree/master/0075-sort-colors) |
 | [0128-longest-consecutive-sequence](https://github.com/digvijaytech123/Leetcode/tree/master/0128-longest-consecutive-sequence) |
@@ -20,6 +21,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/digvijaytech123/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/digvijaytech123/Leetcode/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/digvijaytech123/Leetcode/tree/master/0189-rotate-array) |
 ## Sorting
@@ -49,6 +51,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/digvijaytech123/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/digvijaytech123/Leetcode/tree/master/0053-maximum-subarray) |
 ## Hash Table
 |  |
@@ -76,4 +79,12 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/digvijaytech123/Leetcode/tree/master/0128-longest-consecutive-sequence) |
+## Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/digvijaytech123/Leetcode/tree/master/0042-trapping-rain-water) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/digvijaytech123/Leetcode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
