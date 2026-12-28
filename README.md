@@ -7,6 +7,7 @@
 | ------- |
 | [0053-maximum-subarray](https://github.com/digvijaytech123/Leetcode/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/digvijaytech123/Leetcode/tree/master/0075-sort-colors) |
+| [0128-longest-consecutive-sequence](https://github.com/digvijaytech123/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/digvijaytech123/Leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/digvijaytech123/Leetcode/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/digvijaytech123/Leetcode/tree/master/0238-product-of-array-except-self) |
@@ -52,6 +53,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/digvijaytech123/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/digvijaytech123/Leetcode/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/digvijaytech123/Leetcode/tree/master/0268-missing-number) |
 ## Counting
@@ -70,4 +72,8 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/digvijaytech123/Leetcode/tree/master/0268-missing-number) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/digvijaytech123/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
