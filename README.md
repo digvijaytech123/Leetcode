@@ -96,6 +96,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/digvijaytech123/Leetcode/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/digvijaytech123/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0234-palindrome-linked-list](https://github.com/digvijaytech123/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/digvijaytech123/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -106,6 +107,7 @@
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/digvijaytech123/Leetcode/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/digvijaytech123/Leetcode/tree/master/0242-valid-anagram) |
 | [0796-rotate-string](https://github.com/digvijaytech123/Leetcode/tree/master/0796-rotate-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/digvijaytech123/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -141,4 +143,8 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/digvijaytech123/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/digvijaytech123/Leetcode/tree/master/0142-linked-list-cycle-ii) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/digvijaytech123/Leetcode/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
