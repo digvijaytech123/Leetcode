@@ -9,6 +9,7 @@
 | [0053-maximum-subarray](https://github.com/digvijaytech123/Leetcode/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/digvijaytech123/Leetcode/tree/master/0075-sort-colors) |
 | [0128-longest-consecutive-sequence](https://github.com/digvijaytech123/Leetcode/tree/master/0128-longest-consecutive-sequence) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/digvijaytech123/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/digvijaytech123/Leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/digvijaytech123/Leetcode/tree/master/0189-rotate-array) |
 | [0238-product-of-array-except-self](https://github.com/digvijaytech123/Leetcode/tree/master/0238-product-of-array-except-self) |
@@ -51,6 +52,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/digvijaytech123/Leetcode/tree/master/0002-add-two-numbers) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/digvijaytech123/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/digvijaytech123/Leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/digvijaytech123/Leetcode/tree/master/0268-missing-number) |
 ## Divide and Conquer
@@ -98,6 +100,7 @@
 | ------- |
 | [0020-valid-parentheses](https://github.com/digvijaytech123/Leetcode/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/digvijaytech123/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/digvijaytech123/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/digvijaytech123/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/digvijaytech123/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Monotonic Stack
