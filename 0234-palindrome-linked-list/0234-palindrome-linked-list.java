@@ -9,37 +9,38 @@
  * }
  */
 class Solution {
-    private static ListNode reverse(ListNode head){
+    private static ListNode rev(ListNode head){
+        if(head==null || head.next==null){
+            return head;
+        }
         ListNode prev = null;
         ListNode curr = head;
         while(curr!=null){
             ListNode next = curr.next;
             curr.next = prev;
-            prev  = curr;
+            prev = curr;
             curr = next;
         }
         return prev;
-
     }
     public boolean isPalindrome(ListNode head) {
-        ListNode slow = head;
         ListNode fast = head;
+        ListNode slow = head;
         while(fast.next!=null && fast.next.next!=null){
             slow = slow.next;
             fast = fast.next.next;
         }
-        ListNode secondhalf = reverse(slow.next);
+        ListNode secondHalf = rev(slow.next);
         ListNode first = head;
-        ListNode second = secondhalf;
-        boolean palindrome = true;
+        ListNode second = secondHalf;
         while(second!=null){
             if(first.val!=second.val){
-                palindrome = false;
-                break;
+                return false;
+                //break;
             }
             first = first.next;
             second = second.next;
         }
-        return palindrome;
+        return true;
     }
 }
