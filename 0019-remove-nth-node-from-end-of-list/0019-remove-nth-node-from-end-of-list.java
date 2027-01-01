@@ -18,11 +18,10 @@ class Solution {
             ptr2 = ptr2.next;
         }
         while(ptr2.next!=null){
-            ptr1 = ptr1.next;
-            ptr2 = ptr2.next;
+        ptr1 = ptr1.next;
+        ptr2 = ptr2.next;
         }
-        ptr1.next = ptr1.next.next;
-        return dummy.next;
-
+    ptr1.next = ptr1.next.next;
+    return dummy.next;
     }
 }
