@@ -11,12 +11,12 @@
  */
 public class Solution {
     public ListNode getIntersectionNode(ListNode headA, ListNode headB) {
-        ListNode M = headA;
-        ListNode R = headB;
-        while(M!=R){
-            M = (M==null)?headB:M.next;
-            R = (R==null)?headA:R.next;
+        ListNode A = headA;
+        ListNode B = headB;
+        while(A!=B){
+            A = (A==null)?headB:A.next;
+            B = (B==null)?headA:B.next;
         }
-        return M;
+        return B;
     }
 }
