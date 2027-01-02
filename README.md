@@ -32,6 +32,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/digvijaytech123/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/digvijaytech123/Leetcode/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/digvijaytech123/Leetcode/tree/master/0234-palindrome-linked-list) |
+| [0844-backspace-string-compare](https://github.com/digvijaytech123/Leetcode/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/digvijaytech123/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/digvijaytech123/Leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Sorting
@@ -104,6 +105,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/digvijaytech123/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/digvijaytech123/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0739-daily-temperatures](https://github.com/digvijaytech123/Leetcode/tree/master/0739-daily-temperatures) |
+| [0844-backspace-string-compare](https://github.com/digvijaytech123/Leetcode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/digvijaytech123/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Monotonic Stack
 |  |
@@ -116,6 +118,7 @@
 | [0020-valid-parentheses](https://github.com/digvijaytech123/Leetcode/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/digvijaytech123/Leetcode/tree/master/0242-valid-anagram) |
 | [0796-rotate-string](https://github.com/digvijaytech123/Leetcode/tree/master/0796-rotate-string) |
+| [0844-backspace-string-compare](https://github.com/digvijaytech123/Leetcode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/digvijaytech123/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## String Matching
 |  |
@@ -153,4 +156,8 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/digvijaytech123/Leetcode/tree/master/0020-valid-parentheses) |
+## Simulation
+|  |
+| ------- |
+| [0844-backspace-string-compare](https://github.com/digvijaytech123/Leetcode/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
