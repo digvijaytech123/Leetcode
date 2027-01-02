@@ -15,6 +15,7 @@
 | [0238-product-of-array-except-self](https://github.com/digvijaytech123/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/digvijaytech123/Leetcode/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/digvijaytech123/Leetcode/tree/master/0485-max-consecutive-ones) |
+| [0735-asteroid-collision](https://github.com/digvijaytech123/Leetcode/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/digvijaytech123/Leetcode/tree/master/0739-daily-temperatures) |
 ## Prefix Sum
 |  |
@@ -104,6 +105,7 @@
 | [0042-trapping-rain-water](https://github.com/digvijaytech123/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/digvijaytech123/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0234-palindrome-linked-list](https://github.com/digvijaytech123/Leetcode/tree/master/0234-palindrome-linked-list) |
+| [0735-asteroid-collision](https://github.com/digvijaytech123/Leetcode/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/digvijaytech123/Leetcode/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/digvijaytech123/Leetcode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/digvijaytech123/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -161,5 +163,6 @@
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/digvijaytech123/Leetcode/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/digvijaytech123/Leetcode/tree/master/0844-backspace-string-compare) |
 <!---LeetCode Topics End-->
